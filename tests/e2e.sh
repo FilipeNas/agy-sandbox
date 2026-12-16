@@ -71,7 +71,7 @@ timeout 180 sbx exec -i "$mounted" bash -sEeuo pipefail <<'MOUNTED'
   printf "sandbox write\n" > "$WORKSPACE_DIR/sandbox-marker"
   printf 'Checking nested Docker and network policy\n'
   docker info > /dev/null
-  docker run --rm alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf echo nested-docker-ok
+  docker run --rm alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e echo nested-docker-ok
   curl -fsS --max-time 30 https://docs.docker.com/ -o /dev/null
   if curl -fsS --max-time 15 https://example.com/ -o /dev/null; then
     printf "Network deny rule was not enforced\n" >&2
