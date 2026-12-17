@@ -272,8 +272,8 @@ jobs:
 
       - name: Install full Docker Sandboxes runtime
         env:
-          SBX_VERSION: v0.54.1
-          SBX_SHA256: 98ebf37efac8def632439ae54a90a8cb76bd602ec470e839779487828857aeae
+          SBX_VERSION: v0.57.0
+          SBX_SHA256: 115ff8ba8d12d5fab74e82191ca21219acb34f203674c11f6eef71ed745c6089
         run: |
           set -euo pipefail
           curl -fsSL --retry 3 \
@@ -335,8 +335,8 @@ jobs:
 
       - name: Install sbx CLI
         env:
-          SBX_VERSION: v0.54.1
-          SBX_SHA256: 9b7e4788a8ef8304a2bf5c781adb0aa5b6542c6f9d6318a53bd476e1e0998bf2
+          SBX_VERSION: v0.57.0
+          SBX_SHA256: 1de54a3b0beb65ab00305b995ac11255e50f9b761a23ee542f18e97319575e1c
         run: |
           set -euo pipefail
           curl -fsSL --retry 3 \
